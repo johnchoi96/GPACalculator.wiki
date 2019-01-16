@@ -1,6 +1,11 @@
-# Black Box Testing
+# Black Box Testing for memory leaks
 
- \ | Less | Pretty
+ Test ID | Description | Results
 --- | --- | ---
-*Still* | `renders` | **nicely**
-1 | 2 | 3
+Test 1: Start and Quit | Start ./gpa. Type quit. | TBD
+Test 2: add a course | Start, add one course, quit. | TBD
+Test 3: add multiple course | Start, add 5 courses, quit | TBD
+Test 4: remove a course | Start, add one course, remove a course, quit | TBD
+Test 5: remove multiple courses | Start, add 5 courses, remove third course. Type list. Quit | TBD
+Test 6: add and remove all | Start, add 5 courses, remove all individually, quit. | TBD
+Test 7: add and remove all using remove all command | Start, add 5 courses, type remove all, quit | TBD
